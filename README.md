@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://medium.com/vedhasagaran7"><img src="https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white" /></a>
+  <a href="https://medium.com/@vedhasagaran7"><img src="https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white" /></a>
   <a href="https://leetcode.com/Vedhasagaran"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=Vedhasagaran&color=FF6B35&style=flat" />
 </p>
@@ -126,6 +126,7 @@ A personal productivity tool built around the Eisenhower Matrix — prioritize w
 ### Writing
 
 <!-- BLOG-POST-LIST:START -->
+
 - [Father Forgets](https://www.vedhasagaran.dev/blog/father-forgets)
 <!-- BLOG-POST-LIST:END -->
 
